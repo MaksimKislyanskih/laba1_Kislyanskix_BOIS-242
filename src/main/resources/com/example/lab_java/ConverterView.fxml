@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.lab_java.ConverterController">
+    <children>
+        <Label alignment="TOP_CENTER" prefHeight="17.0" prefWidth="315.0" text="Конвертер" />
+
+        <TextField fx:id="pole" prefHeight="25.0" prefWidth="0.0" promptText="число" />
+
+        <ComboBox fx:id="otkyda" prefHeight="25.0" prefWidth="313.0" />
+        <ComboBox fx:id="kyda" prefHeight="25.0" prefWidth="314.0" />
+
+        <Button fx:id="btn" onAction="#go" prefHeight="25.0" prefWidth="315.0" style="-fx-background-color: red;" text="Рассчитай-ка" />
+
+        <Label fx:id="rez" alignment="TOP_CENTER" prefHeight="17.0" prefWidth="315.0" text="0" textFill="#00fc04" />
+    </children>
+</VBox>
